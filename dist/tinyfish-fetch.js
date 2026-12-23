@@ -158,7 +158,6 @@ export function createTinyFishWebFetchProvider() {
     placeholder: "tf_...",
     signupUrl: "https://agent.tinyfish.ai/api-keys",
     docsUrl: "https://docs.tinyfish.ai/fetch-api",
-    autoDetectOrder: 55,
     credentialPath: CREDENTIAL_PATH,
     inactiveSecretPaths: [CREDENTIAL_PATH],
     getCredentialValue: (config) =>
